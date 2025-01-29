@@ -1,1 +1,1 @@
-Welcome to the governance wiki!
+* [Annual Reviews](https://github.com/LF-Decentralized-Trust/governance/wiki/Annual-Reviews)

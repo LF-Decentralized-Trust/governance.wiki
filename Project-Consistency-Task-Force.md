@@ -1,0 +1,24 @@
+## Task force scope
+
+ - Get the TAC to make clear why certain consistency guidelines were made?
+ - Set expectations for current projects so they understand the TAC's view
+ - Make visible to prospective contributors what the expectations are for projects
+ - Give staff more visibility of what the task force is doing
+ - Should provide a way for new projects to more easily achieve success by providing guidance on behaviours that are consistent with other projects
+ - Should not introduce [minimal|no|some]? workload, overhead, or unnecessary admin for existing projects to complete
+ - 
+
+## Meetings
+
+1. Meeting 1 - Friday 11th July
+  - It's hard for projects to know how to set themselves up in a way that it's easy for them to meet LFDT requirements
+  - Example given of release processes that vary a lot between projects
+  - Different tooling to solve common problems, regardless of coding languages/platforms. E.g. docsite libraries
+
+2. Meeting 2 - Friday 25th?
+
+
+
+## Actions
+
+ - Individual/action/suggested timeline

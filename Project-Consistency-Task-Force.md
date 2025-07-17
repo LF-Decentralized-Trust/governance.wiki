@@ -15,7 +15,12 @@
   - Example given of release processes that vary a lot between projects
   - Different tooling to solve common problems, regardless of coding languages/platforms. E.g. docsite libraries
 
-2. Meeting 2 - Friday 25th?
+2. TAC Thursday 17th July
+  - Move document under `guidelines` instead of `governance`
+  - Compare with other guideline documents to prevent overlap/duplication
+  - Consider what the final output of the task will be, specifically if the document can link to existing material elsewhere in the repo
+
+3. Meeting 2 - Friday 25th
 
 
 

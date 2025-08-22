@@ -21,6 +21,7 @@
    - Consider what the final output of the task will be, specifically if the document can link to existing material elsewhere in the repo
 
 3. Meeting 2 - Friday 25th
+   - Confirmed action completed to move the file from `governing-documents` to `guidelines`
 
 
 

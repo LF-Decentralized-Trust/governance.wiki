@@ -22,6 +22,7 @@
 
 3. Meeting 2 - Friday 25th
    - Confirmed action completed to move the file from `governing-documents` to `guidelines`
+   - Suggest we spend some time comparing guidelines to consistency
 
 
 

@@ -20,9 +20,18 @@
    - Compare with other guideline documents to prevent overlap/duplication
    - Consider what the final output of the task will be, specifically if the document can link to existing material elsewhere in the repo
 
-3. Meeting 2 - Friday 25th
+3. Meeting 2 - Friday 22nd
    - Confirmed action completed to move the file from `governing-documents` to `guidelines`
    - Suggest we spend some time comparing guidelines to consistency
+   - What's the "so that..." or the "for whom" part of consistency
+     - The LFDT to manage and have oversight of projects
+       - E.g. how many sev 1 bugs does each project have
+       - E.g. roadmap
+     - For project consumers/users
+       - E.g. roadmap
+     - For project maintainers
+       - E.g. release planning
+   - What is the level of enforcement for consistency/guidelines?
 
 
 

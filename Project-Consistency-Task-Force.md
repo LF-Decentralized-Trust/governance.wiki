@@ -20,19 +20,27 @@
    - Compare with other guideline documents to prevent overlap/duplication
    - Consider what the final output of the task will be, specifically if the document can link to existing material elsewhere in the repo
 
-3. Meeting 2 - Friday 22nd
+3. Meeting 2 - Friday 22nd August
    - Confirmed action completed to move the file from `governing-documents` to `guidelines`
    - Suggest we spend some time comparing guidelines to consistency
    - What's the "so that..." or the "for whom" part of consistency
-     - The LFDT to manage and have oversight of projects
+     - The LFDT, to manage and have oversight of projects
        - E.g. how many sev 1 bugs does each project have
        - E.g. roadmap
-     - For project consumers/users
+     - For project consumers/users, to have consistent look and feel between LFDT projects
        - E.g. roadmap
      - For project maintainers
        - E.g. release planning
    - What is the level of enforcement for consistency/guidelines?
 
+4. Meeting 3 - Friday 5th September
+   - Discussed the possible output of the consistency task force
+   - Might result in 2 discrete outputs
+     1. Updates to existing governance and guideline documents
+     2. A new document that gives maintainers and users and understanding of why consistency across LFDT projects is important
+   - Discussed root readme layouts
+     - Agreed that we don't want to be prescriptive about precise readme formats
+     - Having an list of links, information, or references that are common across projects, would be valuable. E.g. developer guidelines, info about the project, detailed architecture docs etc.
 
 
 ## Actions

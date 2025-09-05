@@ -41,6 +41,7 @@
    - Discussed root readme layouts
      - Agreed that we don't want to be prescriptive about precise readme formats
      - Having an list of links, information, or references that are common across projects, would be valuable. E.g. developer guidelines, info about the project, detailed architecture docs etc.
+   - Possible discussion to continue on the next call - CVE advisories
 
 
 ## Actions

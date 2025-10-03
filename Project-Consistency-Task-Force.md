@@ -55,6 +55,9 @@
      - Projects could communicate their approach to resolving & triaging bugs
      - Exact content of release notes is likely to vary
 
+6. Meeting 5 - Friday 3rd October
+   - Primary agenda item this week is to discuss target timelines, potentially moving some of the remaining actions to asynchronous discussion via a PR with comments
+
 ## Actions
 
  - Individual/action/suggested timeline

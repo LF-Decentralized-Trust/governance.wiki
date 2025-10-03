@@ -43,6 +43,17 @@
      - Having an list of links, information, or references that are common across projects, would be valuable. E.g. developer guidelines, info about the project, detailed architecture docs etc.
    - Possible discussion to continue on the next call - CVE advisories
 
+5. Meeting 4 - Friday 19th September
+   - There is a potential move away from HackerOne for bug/cve bounties
+   - Some projects manage their own bug bounty programmes
+   - Direction of travel for LFDT projects
+     - All projects must respond appropriately to CVEs
+     - Projects can determine their own approach to bounty programmes (e.g. Besu with ETH)
+   - Separating out CVE reporting and CVE advisory notifications
+   - Separate issue to resolve is updating the `security.md` content for all projects
+   - Issue tracking
+     - Projects could communicate their approach to resolving & triaging bugs
+     - Exact content of release notes is likely to vary
 
 ## Actions
 

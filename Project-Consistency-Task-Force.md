@@ -58,6 +58,11 @@
 6. Meeting 5 - Friday 3rd October
    - Primary agenda item this week is to discuss target timelines, potentially moving some of the remaining actions to asynchronous discussion via a PR with comments
 
+7. Meeting 6 - Friday 7th of November
+   - Reviewed the PR that was introduced to the TAC yesterday
+   - Discussed some minor points and all took actions to review offline and add comments
+   - Aim is for the final task force call to be the call 2 weeks from today
+
 ## Actions
 
  - Individual/action/suggested timeline
